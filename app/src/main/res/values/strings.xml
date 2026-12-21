@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fluid Countdown</string>
+    <string name="widget_description">A circular liquid countdown to February 2, 2027.</string>
+</resources>
